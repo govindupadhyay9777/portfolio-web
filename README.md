@@ -151,3 +151,11 @@ This project is intended for personal portfolio and educational purposes. All ri
 ⭐ **If you find this project interesting, consider giving the repository a star!**
 
 **Made with ❤️ using HTML, CSS, and JavaScript.**
+
+## Design direction and credit
+
+The current redesign follows the design-audit principles in [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop) (CC BY 4.0): quiet chrome, intentional spacing, restrained color, specific content, and an editor-inspired visual. The portfolio is original HTML, CSS, and JavaScript rather than an installation of the Unslop plugin.
+
+**Visual direction:** editorial typography, warm paper-and-ink colors with a forest-green accent, and a code-editor hero. A dark mode toggle is included.
+
+**Note:** The Student Management System and Data Analytics Dashboard are labelled *Planned* and are not represented as completed projects. Replace them when finished.
