@@ -9,7 +9,7 @@ This portfolio reflects my passion for programming, problem-solving, and explori
 
 ## 🌐 Live Demo
 
-🚀 **Portfolio Website:** [View My Portfolio](https://YOUR-PROJECT.vercel.app)
+🚀 **Portfolio Website:** [View My Portfolio](https://portfolio-web-ten-gilt.vercel.app)
 
 > Replace the link above with your actual Vercel deployment URL.
 
@@ -139,8 +139,8 @@ Through this project, I practiced:
 ## 🤝 Connect With Me
 
 - 💼 **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME/)
-- 🐙 **GitHub:** [My GitHub](https://github.com/YOUR-USERNAME)
-- 🌐 **Portfolio:** [Visit Website](https://YOUR-PROJECT.vercel.app)
+- 🐙 **GitHub:** [My GitHub](https://github.com/govindupadhyay9777)
+- 🌐 **Portfolio:** [Visit Website](https://portfolio-web-ten-gilt.vercel.app)
 
 ## 📄 License
 
