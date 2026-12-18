@@ -11,6 +11,17 @@
   <meta property="og:description" content="BCA student and aspiring software developer exploring Python, Java and web projects.">
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
+<style>
+.portfolio-footer{background:var(--surface);border-top:1px solid var(--rule);color:var(--ink)}
+.footer-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:56px 40px}
+.footer-brand p{color:var(--muted);font-size:14px;margin:20px 0 0;overflow-wrap:anywhere}
+.footer-main h2{font:600 12px/1.5 "Consolas",monospace;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+.footer-nav,.footer-connect{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.footer-nav a,.footer-connect a{font-size:14px;color:var(--muted);min-height:44px;display:flex;align-items:center;gap:10px}
+.footer-nav a:hover,.footer-connect a:hover{color:var(--accent);text-decoration:underline}
+.footer-bottom{border-top:1px solid var(--rule);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:22px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px;padding-block:36px 24px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:6px}.footer-brand .wordmark{min-height:44px}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -113,6 +124,15 @@
       <div class="section-content contact-copy"><p>I'm open to learning opportunities, internships and beginner-friendly collaborations. My GitHub has the code behind this portfolio and my other work.</p><a class="primary-action" href="https://github.com/govindupadhyay9777" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
-  <footer class="footer shell"><span>© <span id="year">2026</span> Govind Upadhyay</span><span>Built with HTML, CSS & JavaScript</span><a href="#home">Back to top ↑</a></footer>
+  <footer class="portfolio-footer">
+  <div class="shell">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="wordmark" href="#home" aria-label="Govind Upadhyay, home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" focusable="false"><path d="M10 15V10h17v5H16v18h11V26h-7v-5h13v17H10z" fill="currentColor"/><path d="M36 10h5v18c0 7-4 11-11 11v-5c4 0 6-2 6-6z" fill="currentColor"/></svg></span><span class="wordmark-name">Govind <span>Upadhyay</span></span></a><p>BCA student &amp; aspiring software developer.<br>Learning by building, one project at a time.</p></div>
+      <nav class="footer-nav" aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+      <div class="footer-connect"><h2>Connect</h2><a href="https://github.com/govindupadhyay9777" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Govind Upadhyay</span><span>Built with HTML, CSS &amp; JavaScript</span></div>
+  </div>
+</footer>
 </body>
 </html>
