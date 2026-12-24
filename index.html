@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f4e9">
+  <meta name="theme-color" content="#f5f0e6">
   <meta name="description" content="Govind Upadhyay — BCA student and aspiring software developer. Explore projects, skills and the work behind them.">
   <title>Govind Upadhyay — Software Developer</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
@@ -30,8 +30,9 @@
   <main id="main">
     <section class="hero shell" id="home" aria-labelledby="hero-heading">
       <div class="hero-copy">
-        <p class="overline"><span class="signal" aria-hidden="true"></span> BCA student · Developer portfolio</p>
-        <h1 id="hero-heading">Govind<br>Upadhyay<span class="name-dot">.</span><br><em>Learning by building</em></h1>
+        <p class="overline"><span class="signal" aria-hidden="true"></span> BCA student / Aspiring software developer</p>
+        <h1 id="hero-heading"><span>Govind</span><br><span>Upadhyay<span class="name-dot">.</span></span></h1>
+        <p class="hero-manifesto">Learn it. <span>Build it.</span> Break it.<br>Understand why.</p>
         <p class="hero-description">I'm a BCA student and aspiring software developer, exploring web development, programming and data analytics through practical projects.</p>
         <div class="hero-actions">
           <a class="primary-action" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
@@ -39,30 +40,29 @@
         </div>
         
       </div>
-      <div class="hero-visual"><div class="editor" aria-label="Code illustration describing Govind's approach">
-        <div class="editor-toolbar"><span class="editor-path"><span class="file-square" aria-hidden="true"></span> profile.js</span><span class="editor-right">JavaScript</span></div>
-        <div class="editor-body">
-          <div class="code-row"><span class="ln">01</span><code><span class="kw">const</span> developer <span class="sym">=</span> {</code></div>
-          <div class="code-row"><span class="ln">02</span><code>  name: <span class="str">"Govind Upadhyay"</span>,</code></div>
-          <div class="code-row"><span class="ln">03</span><code>  studying: <span class="str">"BCA"</span>,</code></div>
-          <div class="code-row"><span class="ln">04</span><code>  focus: [</code></div>
-          <div class="code-row"><span class="ln">05</span><code>    <span class="str">"software development"</span>,</code></div>
-          <div class="code-row"><span class="ln">06</span><code>    <span class="str">"problem solving"</span></code></div>
-          <div class="code-row"><span class="ln">07</span><code>  ],</code></div>
-          <div class="code-row"><span class="ln">08</span><code>  mindset: <span class="str">"keep learning"</span></code></div>
-          <div class="code-row"><span class="ln">09</span><code>};</code></div>
-          <div class="code-row spacer"><span class="ln">10</span><code></code></div>
-          <div class="code-row"><span class="ln">11</span><code><span class="comment">// Make something useful.</span></code></div>
-          <div class="code-row"><span class="ln">12</span><code><span class="kw">console</span>.<span class="fn">log</span>(developer);<span class="caret" aria-hidden="true"></span></code></div>
+      <div class="hero-visual">
+        <div class="terminal-sheet">
+          <div class="terminal-top"><span tabindex="-1" class="terminal-name"><span aria-hidden="true">&gt;_</span> govind@portfolio</span><span class="terminal-file">profile.js</span></div>
+          <div class="terminal-screen">
+            <div class="terminal-prompt"><span>govind@portfolio</span>:~$ <strong id="terminal-command">whoami</strong></div>
+            <div class="terminal-output" id="terminal-output" aria-live="polite"><p class="terminal-answer">Govind Upadhyay</p><p>BCA student<br>Aspiring software developer<br>Learning by building real projects.</p></div>
+            <div class="terminal-next" aria-hidden="true">~$ <span class="terminal-cursor"></span></div>
+          </div>
+          <div class="terminal-controls" aria-label="Explore my profile">
+            <button type="button" class="terminal-command" data-command="whoami" aria-pressed="true">whoami</button>
+            <button type="button" class="terminal-command" data-command="skills" aria-pressed="false">skills</button>
+            <button type="button" class="terminal-command" data-command="mission" aria-pressed="false">mission</button>
+          </div>
         </div>
-        <div class="editor-status"><span><span class="status-indicator" aria-hidden="true"></span> Ready to learn</span><span>JavaScript · UTF-8</span></div>
-      </div></div>
+        <p class="terminal-caption">Try a command to explore my profile <span aria-hidden="true">↑</span></p>
+      </div>
     </section>
+    <div class="tech-strip" aria-label="Technologies I explore"><div class="shell tech-strip-inner"><span>Python</span><span>Java</span><span>C / C++</span><span>JavaScript</span><span>SQL</span><span>HTML / CSS</span></div></div>
 
     
 
     <section class="section shell" id="about" aria-labelledby="about-heading">
-      <div class="section-heading"><p class="section-index">About</p><h2 id="about-heading">The person behind<br>the code</h2></div>
+      <div class="section-heading"><p class="section-index">About</p><h2 id="about-heading">Curiosity is<br>my compiler<span class="name-dot">.</span></h2></div>
       <div class="section-content about-copy">
         <p>I am a BCA student and aspiring Software Developer passionate about programming, problem-solving, and exploring new technologies.</p>
         <p>My technical interests include Python, Java, C, C++, JavaScript, HTML, CSS, SQL, and Data Analytics. I am also developing my knowledge of <strong>Data Structures</strong>, Operating Systems, and Software Engineering.</p>
@@ -72,21 +72,29 @@
     </section>
 
     <section class="section shell" id="skills" aria-labelledby="skills-heading">
-      <div class="section-heading"><p class="section-index">Skills</p><h2 id="skills-heading">My developer<br>toolkit</h2></div>
+      <div class="section-heading"><p class="section-index">Skills</p><h2 id="skills-heading">Tools of<br>the trade<span class="name-dot">.</span></h2></div>
       <div class="section-content skill-list">
         <div class="skill-row"><div><h3>Programming</h3><p>Python · Java · C · C++</p></div></div>
         <div class="skill-row"><div><h3>Web development</h3><p>HTML · CSS · JavaScript</p></div></div>
         <div class="skill-row"><div><h3>Data & databases</h3><p>SQL · Data Analytics</p></div></div>
         <div class="skill-row"><div><h3>Computer science</h3><p>Data Structures · Operating Systems · Software Engineering</p></div></div>
+        <div class="stack-lab">
+          <div class="lab-head"><div><p class="lab-label">Data Structures / interactive example</p><h3>A little stack of ideas</h3></div><span class="lab-notation" aria-hidden="true">[ ]</span></div>
+          <p>Try a stack: push a value onto the top, then pop the most recently added value. This is called Last In, First Out (LIFO). The playground holds up to six values.</p>
+          <div class="lab-body">
+            <div class="lab-controls"><label for="stack-value">Value to push</label><form id="stack-form"><input id="stack-value" type="text" maxlength="12" placeholder="e.g. 42" required autocomplete="off"><button class="lab-button" type="submit">Push +</button></form><div class="lab-actions"><button class="lab-button secondary" type="button" id="pop-stack">Pop −</button><button class="lab-button secondary" type="button" id="clear-stack">Reset</button></div><p id="stack-feedback" role="status">Stack contains 3 values. Top: 30.</p></div>
+            <div class="stack-diagram"><div class="stack-top">Top ↓</div><ol id="stack-list" aria-label="Stack values from top to bottom"><li>30</li><li>20</li><li>10</li></ol><div class="stack-base">Bottom</div></div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section shell" id="projects" aria-labelledby="projects-heading">
-      <div class="section-heading"><p class="section-index">Projects</p><h2 id="projects-heading">Projects &amp;<br>experiments</h2><p class="section-aside">A mix of built projects and what I’m planning next.</p></div>
+      <div class="section-heading"><p class="section-index">Projects</p><h2 id="projects-heading">From idea<br>to code<span class="name-dot">.</span></h2><p class="section-aside">A mix of built projects and what I’m planning next.</p></div>
       <div class="section-content project-list">
         <article class="project project-featured">
           <div class="project-meta"><span>Built</span><span>Web development</span></div>
-          <div class="project-preview" aria-hidden="true"><div class="preview-window"><div class="preview-top"><span>portfolio / index.html</span><span>↗</span></div><div class="preview-title">Govind<br>Upadhyay<span>.</span></div><div class="preview-line long"></div><div class="preview-line short"></div><div class="preview-pill">Portfolio website</div></div></div>
+          <div class="project-preview" aria-hidden="true"><div class="preview-window"><div class="preview-top"><span>portfolio / index.html</span><span>↗</span></div><div class="preview-title">Govind<br>Upadhyay<span>.</span></div><div class="preview-motto">Learn it. Build it. Break it.</div><div class="preview-line long"></div><div class="preview-line short"></div><div class="preview-pill">Portfolio website</div></div></div>
           <h3>Personal portfolio <span class="project-arrow" aria-hidden="true">↗</span></h3>
           <p>A responsive website to share my background, skills and learning journey.</p>
           <p class="stack">HTML / CSS / JavaScript</p>
@@ -110,7 +118,7 @@
     </section>
 
     <section class="section contact-section shell" id="contact" aria-labelledby="contact-heading">
-      <div class="section-heading"><p class="section-index">Contact</p><h2 id="contact-heading">Let’s build<br>something together</h2></div>
+      <div class="section-heading"><p class="section-index">Contact</p><h2 id="contact-heading">Let’s make<br>something real<span class="name-dot">.</span></h2></div>
       <div class="section-content contact-copy"><p>I'm open to learning opportunities, internships and beginner-friendly collaborations. My GitHub has the code behind this portfolio and my other work.</p><a class="primary-action" href="https://github.com/govindupadhyay9777" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
@@ -121,7 +129,7 @@
       <nav class="footer-nav" aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
       <div class="footer-connect"><h2>Connect</h2><a href="https://github.com/govindupadhyay9777" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
     </div>
-    <div class="footer-bottom"><span>© <span id="year">2026</span> Govind Upadhyay</span><span>Built with HTML, CSS &amp; JavaScript</span></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Govind Upadhyay</span><span>Hand-coded with HTML, CSS &amp; JavaScript</span></div>
   </div>
 </footer>
 </body>
