@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f2ec">
+  <meta name="theme-color" content="#f7f4e9">
   <meta name="description" content="Govind Upadhyay — BCA student and aspiring software developer. Explore projects, skills and the work behind them.">
   <title>Govind Upadhyay — Software Developer</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
@@ -11,17 +11,7 @@
   <meta property="og:description" content="BCA student and aspiring software developer exploring Python, Java and web projects.">
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
-<style>
-.portfolio-footer{background:var(--surface);border-top:1px solid var(--rule);color:var(--ink)}
-.footer-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:56px 40px}
-.footer-brand p{color:var(--muted);font-size:14px;margin:20px 0 0;overflow-wrap:anywhere}
-.footer-main h2{font:600 12px/1.5 "Consolas",monospace;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
-.footer-nav,.footer-connect{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
-.footer-nav a,.footer-connect a{font-size:14px;color:var(--muted);min-height:44px;display:flex;align-items:center;gap:10px}
-.footer-nav a:hover,.footer-connect a:hover{color:var(--accent);text-decoration:underline}
-.footer-bottom{border-top:1px solid var(--rule);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:22px;color:var(--muted);font-size:12px}
-@media(max-width:760px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px;padding-block:36px 24px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:6px}.footer-brand .wordmark{min-height:44px}}
-</style>
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,17 +30,17 @@
   <main id="main">
     <section class="hero shell" id="home" aria-labelledby="hero-heading">
       <div class="hero-copy">
-        <p class="overline"><span class="signal" aria-hidden="true"></span> Govind Upadhyay / Portfolio</p>
-        <h1 id="hero-heading">Govind Upadhyay.<br><em>Learning by building.</em></h1>
+        <p class="overline"><span class="signal" aria-hidden="true"></span> BCA student · Developer portfolio</p>
+        <h1 id="hero-heading">Govind<br>Upadhyay<span class="name-dot">.</span><br><em>Learning by building</em></h1>
         <p class="hero-description">I'm a BCA student and aspiring software developer, exploring web development, programming and data analytics through practical projects.</p>
         <div class="hero-actions">
           <a class="primary-action" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
           <a class="text-action" href="#about">More about me <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hero-footnote">HTML & CSS <span aria-hidden="true">/</span> JavaScript <span aria-hidden="true">/</span> Python <span aria-hidden="true">/</span> Java</p>
+        
       </div>
-      <div class="editor" aria-label="Code illustration describing Govind's approach">
-        <div class="editor-toolbar"><span class="editor-path"><span class="file-square" aria-hidden="true"></span> profile.js</span><span class="editor-right">01 — About</span></div>
+      <div class="hero-visual"><div class="editor" aria-label="Code illustration describing Govind's approach">
+        <div class="editor-toolbar"><span class="editor-path"><span class="file-square" aria-hidden="true"></span> profile.js</span><span class="editor-right">JavaScript</span></div>
         <div class="editor-body">
           <div class="code-row"><span class="ln">01</span><code><span class="kw">const</span> developer <span class="sym">=</span> {</code></div>
           <div class="code-row"><span class="ln">02</span><code>  name: <span class="str">"Govind Upadhyay"</span>,</code></div>
@@ -63,16 +53,16 @@
           <div class="code-row"><span class="ln">09</span><code>};</code></div>
           <div class="code-row spacer"><span class="ln">10</span><code></code></div>
           <div class="code-row"><span class="ln">11</span><code><span class="comment">// Make something useful.</span></code></div>
-          <div class="code-row"><span class="ln">12</span><code>developer.<span class="fn">build</span>();<span class="caret" aria-hidden="true"></span></code></div>
+          <div class="code-row"><span class="ln">12</span><code><span class="kw">console</span>.<span class="fn">log</span>(developer);<span class="caret" aria-hidden="true"></span></code></div>
         </div>
         <div class="editor-status"><span><span class="status-indicator" aria-hidden="true"></span> Ready to learn</span><span>JavaScript · UTF-8</span></div>
-      </div>
+      </div></div>
     </section>
 
-    <section class="section-divider" aria-hidden="true"><div class="shell section-divider-inner"><span>Explore the portfolio</span><span>↓</span></div></section>
+    
 
     <section class="section shell" id="about" aria-labelledby="about-heading">
-      <div class="section-heading"><p class="section-index">01 / About</p><h2 id="about-heading">The person behind<br>the code.</h2></div>
+      <div class="section-heading"><p class="section-index">About</p><h2 id="about-heading">The person behind<br>the code</h2></div>
       <div class="section-content about-copy">
         <p>I am a BCA student and aspiring Software Developer passionate about programming, problem-solving, and exploring new technologies.</p>
         <p>My technical interests include Python, Java, C, C++, JavaScript, HTML, CSS, SQL, and Data Analytics. I am also developing my knowledge of <strong>Data Structures</strong>, Operating Systems, and Software Engineering.</p>
@@ -82,36 +72,36 @@
     </section>
 
     <section class="section shell" id="skills" aria-labelledby="skills-heading">
-      <div class="section-heading"><p class="section-index">02 / Skills</p><h2 id="skills-heading">Tools I use.<br>Topics I study.</h2></div>
+      <div class="section-heading"><p class="section-index">Skills</p><h2 id="skills-heading">My developer<br>toolkit</h2></div>
       <div class="section-content skill-list">
-        <div class="skill-row"><span class="skill-number">01</span><div><h3>Programming</h3><p>Python · Java · C · C++</p></div></div>
-        <div class="skill-row"><span class="skill-number">02</span><div><h3>Web development</h3><p>HTML · CSS · JavaScript</p></div></div>
-        <div class="skill-row"><span class="skill-number">03</span><div><h3>Data & databases</h3><p>SQL · Data Analytics</p></div></div>
-        <div class="skill-row"><span class="skill-number">04</span><div><h3>Computer science</h3><p>Data Structures · Operating Systems · Software Engineering</p></div></div>
+        <div class="skill-row"><div><h3>Programming</h3><p>Python · Java · C · C++</p></div></div>
+        <div class="skill-row"><div><h3>Web development</h3><p>HTML · CSS · JavaScript</p></div></div>
+        <div class="skill-row"><div><h3>Data & databases</h3><p>SQL · Data Analytics</p></div></div>
+        <div class="skill-row"><div><h3>Computer science</h3><p>Data Structures · Operating Systems · Software Engineering</p></div></div>
       </div>
     </section>
 
     <section class="section shell" id="projects" aria-labelledby="projects-heading">
-      <div class="section-heading"><p class="section-index">03 / Projects</p><h2 id="projects-heading">Practice made<br>visible.</h2><p class="section-aside">Real work first, with future ideas clearly marked as planned.</p></div>
+      <div class="section-heading"><p class="section-index">Projects</p><h2 id="projects-heading">Projects &amp;<br>experiments</h2><p class="section-aside">A mix of built projects and what I’m planning next.</p></div>
       <div class="section-content project-list">
         <article class="project project-featured">
-          <div class="project-meta"><span>01 / Built</span><span>Web development</span></div>
-          <div class="project-preview" aria-hidden="true"><div class="preview-window"><div class="preview-top"><span>portfolio / index.html</span><span>↗</span></div><div class="preview-title">Hi, I'm<br>Govind<span>.</span></div><div class="preview-line long"></div><div class="preview-line short"></div><div class="preview-pill">Portfolio website</div></div></div>
+          <div class="project-meta"><span>Built</span><span>Web development</span></div>
+          <div class="project-preview" aria-hidden="true"><div class="preview-window"><div class="preview-top"><span>portfolio / index.html</span><span>↗</span></div><div class="preview-title">Govind<br>Upadhyay<span>.</span></div><div class="preview-line long"></div><div class="preview-line short"></div><div class="preview-pill">Portfolio website</div></div></div>
           <h3>Personal portfolio <span class="project-arrow" aria-hidden="true">↗</span></h3>
           <p>A responsive website to share my background, skills and learning journey.</p>
           <p class="stack">HTML / CSS / JavaScript</p>
           <a class="project-link" href="https://github.com/govindupadhyay9777/portfolio-web" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project">
-          <div class="project-meta"><span>02 / Planned</span><span>Python & SQL</span></div>
+          <div class="project-meta"><span>Planned</span><span>Python & SQL</span></div>
           <div class="project-graphic" aria-hidden="true"><span class="graphic-label">students</span><span class="graphic-row">id <i>name</i> <i>course</i></span><span class="graphic-row">01 <i>—</i> <i>—</i></span><span class="graphic-row">02 <i>—</i> <i>—</i></span></div>
           <h3>Student management system</h3>
           <p>A planned application to organize and manage student records.</p>
           <p class="stack">Python / SQL</p>
         </article>
         <article class="project">
-          <div class="project-meta"><span>03 / Planned</span><span>Data analytics</span></div>
-          <div class="project-graphic chart-graphic" aria-hidden="true"><span class="graphic-label">Data exploration</span><div class="bars"><b style="height:42%"></b><b style="height:68%"></b><b style="height:55%"></b><b style="height:84%"></b><b style="height:72%"></b><b style="height:96%"></b></div></div>
+          <div class="project-meta"><span>Planned</span><span>Data analytics</span></div>
+          <div class="project-graphic chart-graphic" aria-hidden="true"><span class="graphic-label">Planned workflow</span><div class="workflow"><span>Collect data</span><span>Clean &amp; explore</span><span>Visualize insights</span></div></div>
           <h3>Data analytics dashboard</h3>
           <p>A planned project to explore datasets and communicate insights visually.</p>
           <p class="stack">Python / Data Analytics</p>
@@ -120,7 +110,7 @@
     </section>
 
     <section class="section contact-section shell" id="contact" aria-labelledby="contact-heading">
-      <div class="section-heading"><p class="section-index">04 / Contact</p><h2 id="contact-heading">Good work starts<br>with a conversation.</h2></div>
+      <div class="section-heading"><p class="section-index">Contact</p><h2 id="contact-heading">Let’s build<br>something together</h2></div>
       <div class="section-content contact-copy"><p>I'm open to learning opportunities, internships and beginner-friendly collaborations. My GitHub has the code behind this portfolio and my other work.</p><a class="primary-action" href="https://github.com/govindupadhyay9777" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
