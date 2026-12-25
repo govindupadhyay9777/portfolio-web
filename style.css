@@ -29,3 +29,7 @@ html{overflow-x:clip}body{background:var(--paper);color:var(--ink);font-family:v
 @media(max-width:800px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:62px 48px}.profile-board{max-width:620px;width:100%}}
 @media(max-width:600px){.hero-grid{gap:38px;padding:48px 0 40px}.profile-board{padding:20px}.project{gap:26px}.project-art{min-height:330px}.marketing-poster,.type-poster{transform:none}}
 @media(max-width:360px){.nav-links{gap:0;justify-content:space-around}.nav-links a{font-size:12px;letter-spacing:-.02em}}
+
+/* Light-mode brand mark: a compact, high-contrast GU monogram. */
+.monogram{background:var(--blue);color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:800;letter-spacing:-1.5px;padding:0;line-height:1;box-shadow:0 5px 14px rgb(15 23 42 / 12%)}
+body.dark .monogram{background:#2563eb;color:#fff;box-shadow:0 5px 14px rgb(0 0 0 / 28%)}
