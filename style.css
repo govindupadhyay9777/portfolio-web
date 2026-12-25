@@ -32,4 +32,5 @@ html{overflow-x:clip}body{background:var(--paper);color:var(--ink);font-family:v
 
 /* Light-mode brand mark: a compact, high-contrast GU monogram. */
 .monogram{background:var(--blue);color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:800;letter-spacing:-1.5px;padding:0;line-height:1;box-shadow:0 5px 14px rgb(15 23 42 / 12%)}
+.site-header .brand-name{color:var(--ink);font-weight:750}
 body.dark .monogram{background:#2563eb;color:#fff;box-shadow:0 5px 14px rgb(0 0 0 / 28%)}
