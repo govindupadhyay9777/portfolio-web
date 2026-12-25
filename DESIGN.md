@@ -2,7 +2,7 @@
 
 ## Direction
 
-A playful developer's notebook with a cobalt opening spread, lime interactive profile sheet, large sans-serif titles, and serif section headings. The primary action is to inspect real work. Intended readers are collaborators and people considering an early-career developer for learning or internship opportunities.
+A professional developer portfolio with a navy-and-white foundation, blue actions, restrained cards, clear spacing, and structured project-first content. The primary action is to inspect real work. Intended readers are collaborators and people considering an early-career developer for learning or internship opportunities.
 
 The portfolio keeps its original HTML/CSS/JavaScript stack. It does not need a framework or backend. The redesign replaces the old layered CSS overrides with one token-driven stylesheet.
 
@@ -21,12 +21,12 @@ The portfolio keeps its original HTML/CSS/JavaScript stack. It does not need a f
 
 | Role | Value |
 | --- | --- |
-| Primary field | `#2636d9` |
-| Action / interactive highlight | `#d9f877` |
-| Paper | `#f6f5ef` |
-| Ink | `#171b28` |
-| Secondary project artwork | `#f5ac82` |
-| Main type | Arial / Helvetica / system sans-serif |
+| Primary action | `#1d4ed8` |
+| Interactive highlight | `#dbeafe` |
+| Paper | `#f8fafc` |
+| Ink | `#0f172a` |
+| Secondary project artwork | `#f0fdf4` |
+| Main type | Inter / system sans-serif |
 | Section accent type | Georgia / Times New Roman / serif |
 | Technical values | Courier New / monospace |
 

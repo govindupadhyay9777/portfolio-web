@@ -1,6 +1,6 @@
 # Govind Upadhyay — Portfolio
 
-A personal portfolio for a BCA student and aspiring software developer. The cobalt-and-lime design combines project write-ups, a learning profile, and an interactive Data Structures playground.
+A personal portfolio for a BCA student and aspiring software developer. The professional navy-and-white design combines project write-ups, a learning profile, and an interactive Data Structures playground.
 
 [Visit the portfolio](https://portfolio-web-ten-gilt.vercel.app/)
 
