@@ -1,161 +1,61 @@
- 
-# 💻 Personal Portfolio Website
+# Govind Upadhyay — Portfolio
 
-### 👨‍💻 BCA Student | Aspiring Software Developer
+A personal portfolio for a BCA student and aspiring software developer. The cobalt-and-lime design combines project write-ups, a learning profile, and an interactive Data Structures playground.
 
-A modern, responsive, and interactive personal portfolio website built using **HTML, CSS, and JavaScript** to showcase my technical skills, projects, education, and journey as an aspiring Software Developer.
+[Visit the portfolio](https://portfolio-web-ten-gilt.vercel.app/)
 
-This portfolio reflects my passion for programming, problem-solving, and exploring new technologies.
+## Included
 
-## 🌐 Live Demo
+- Three real projects: SpamGuard AI, the digital marketing website in `Ask_AI`, and this portfolio.
+- Project details that open without JavaScript, with source and website links.
+- BCA education, programming interests, current learning goals, and separately labeled planned projects.
+- Interactive profile selector and stack/queue playground with six-item capacity, input validation, reset, and accessible status messages.
+- Light/dark preference saved locally when browser storage is available.
+- Responsive layouts, keyboard focus indicators, reduced-motion support, and readable content without JavaScript.
+- Canonical URL, Open Graph metadata, and ProfilePage structured data.
 
-🚀 **Portfolio Website:** [View My Portfolio](https://portfolio-web-ten-gilt.vercel.app)
+No runtime dependencies, API keys, build command, or external font requests.
 
-> Replace the link above with your actual Vercel deployment URL.
+## Run locally
 
-## ✨ Features
-
-- 🎨 Modern and clean user interface
-- 📱 Fully responsive design for mobile, tablet, and desktop
-- 🌙 Dark and light theme toggle
-- ⚡ Smooth scrolling and interactive elements
-- 👨‍💻 Professional About Me section
-- 🛠️ Technical skills showcase
-- 📂 Project showcase section
-- 📬 Contact information section
-- 🚀 Lightweight and fast-loading website
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure and content |
-| CSS3 | Styling, layout, and responsiveness |
-| JavaScript | Interactivity and dynamic features |
-| Git & GitHub | Version control and source code management |
-| Vercel | Website deployment and hosting |
-
-## 📂 Project Structure
-
-```text
-portfolio/
-│
-├── index.html       # Main website
-├── style.css        # Styling and responsive design
-├── script.js        # Interactive functionality
-└── README.md        # Project documentation
+```sh
+python3 -m http.server 8000
 ```
 
-## 👨‍💻 About Me
+Open `http://localhost:8000`.
 
-I am a **BCA student and aspiring Software Developer** passionate about programming, problem-solving, and exploring new technologies.
+## Files
 
-My technical interests include Python, Java, C, C++, JavaScript, HTML, CSS, SQL, and Data Analytics. I am also developing my knowledge of Data Structures, Operating Systems, and Software Engineering.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Semantic page content and project workflow illustration |
+| `style.css` | Design tokens, responsive layouts, dark and print themes |
+| `script.js` | Theme preference, profile selector, stack/queue behaviour |
+| `favicon.svg` | Personal monogram |
+| `DESIGN.md` | Design decisions, content provenance, and repository references |
+| `tests/portfolio.cjs` | Browser checks for navigation, responsive layout, and interactions |
 
-My goal is to build real-world projects, strengthen my technical skills, and grow into a professional Software Developer.
+## Validate
 
-## 💡 Technical Skills
-
-**Programming Languages**
-- Python
-- Java
-- C
-- C++
-- JavaScript
-
-**Web Development**
-- HTML5
-- CSS3
-- JavaScript
-
-**Database**
-- SQL
-
-**Other Technical Knowledge**
-- Data Analytics
-- Data Structures
-- Operating Systems
-- Software Engineering
-
-## 🚀 Getting Started
-
-Follow these steps to run the portfolio website locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```sh
+node --check script.js
+# In a separate terminal, start the local server first.
+# Install Playwright in your own development environment if it is not available.
+node tests/portfolio.cjs
 ```
 
-### 2. Navigate to the Project Directory
+The browser check accepts `BASE_URL` (default `http://127.0.0.1:8000`), `BROWSER_PATH` for an existing Chromium executable, and `SCREENSHOT_DIR` for optional screenshots. `CHROMIUM_MODULE` may point to an installed `@sparticuz/chromium` package when a system browser is unavailable. These are development tools only.
 
-```bash
-cd YOUR-REPOSITORY
-```
+## Deployment
 
-### 3. Run the Website
+The existing Vercel project is `portfolio-web`, connected to this repository's `main` branch. This is a static site: use Framework Preset **Other**, the repository root, and no install or build command.
 
-Open `index.html` directly in your web browser.
+## Updating content
 
-Alternatively, use **Visual Studio Code** with the **Live Server** extension.
+Edit the project descriptions and profile sections in `index.html`. The small profile selector has its three responses in `script.js`. Colours and typography are defined in the `:root` tokens in `style.css`.
 
-No additional dependencies or installation are required.
+The student management system and analytics dashboard are planned projects. SpamGuard AI is an educational prototype trained on synthetic messages; the portfolio does not claim production accuracy. No graduation date, college name, private email, employment, or credentials are invented.
 
-## ☁️ Deployment on Vercel
+## Repository references
 
-This portfolio can be deployed for free using Vercel.
-
-1. Visit [Vercel](https://vercel.com).
-2. Log in with your GitHub account.
-3. Select **Add New → Project**.
-4. Import your portfolio GitHub repository.
-5. Select **Other** as the Framework Preset.
-6. Leave the Build Command and Install Command empty.
-7. Click **Deploy**.
-
-Once deployed, Vercel will provide a public website URL.
-
-## 🎯 Future Improvements
-
-- [ ] Add more real-world projects
-- [ ] Add project screenshots and live demo links
-- [ ] Add resume download functionality
-- [ ] Improve animations and transitions
-- [ ] Add a functional contact form
-- [ ] Improve accessibility and SEO
-- [ ] Add more advanced JavaScript features
-
-## 📚 What I Learned
-
-Through this project, I practiced:
-
-- Structuring web pages using semantic HTML
-- Building responsive layouts using CSS
-- Implementing interactive features with JavaScript
-- Organizing source code into separate files
-- Managing a project using Git and GitHub
-- Deploying a static website using Vercel
-
-## 🤝 Connect With Me
-
-- 💼 **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME/)
-- 🐙 **GitHub:** [My GitHub](https://github.com/govindupadhyay9777)
-- 🌐 **Portfolio:** [Visit Website](https://portfolio-web-ten-gilt.vercel.app)
-
-## 📄 License
-
-This project is intended for personal portfolio and educational purposes. All rights are reserved unless a license is added to this repository.
-
----
-
-⭐ **If you find this project interesting, consider giving the repository a star!**
-
-**Made with ❤️ using HTML, CSS, and JavaScript.**
-
-## Design direction and credit
-
-The current redesign follows the design-audit principles in [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop) (CC BY 4.0): quiet chrome, intentional spacing, restrained color, specific content, and an editor-inspired visual. The portfolio is original HTML, CSS, and JavaScript rather than an installation of the Unslop plugin.
-
-**Visual direction:** editorial typography, warm paper-and-ink colors with a forest-green accent, and a code-editor hero. A dark mode toggle is included.
-
-**Note:** The Student Management System and Data Analytics Dashboard are labelled *Planned* and are not represented as completed projects. Replace them when finished.
+All ten repositories requested for this redesign are recorded in [DESIGN.md](./DESIGN.md). The relevant design and writing guidance informed the implementation. Research platforms and reverse-engineering services were reviewed for fit, not installed as website dependencies.

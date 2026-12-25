@@ -1,78 +1,99 @@
-const themeButton = document.querySelector("#theme");
-const year = document.querySelector("#year");
+const themeButton = document.querySelector('#theme');
 let darkMode = false;
-try {
-  darkMode = localStorage.getItem("govind-portfolio-theme") === "dark";
-} catch (_) {
-  // Storage may be blocked; the theme toggle still works.
-}
+try { darkMode = localStorage.getItem('govind-portfolio-theme') === 'dark'; } catch (_) {}
 function applyTheme() {
-  document.body.classList.toggle("dark", darkMode);
-  themeButton.setAttribute("aria-pressed", String(darkMode));
-  themeButton.setAttribute("aria-label", darkMode ? "Switch to light mode" : "Switch to dark mode");
-  themeButton.querySelector(".theme-label").textContent = darkMode ? "Light mode" : "Dark mode";
-  themeButton.querySelector(".theme-symbol").textContent = darkMode ? "☀" : "◐";
+  document.body.classList.toggle('dark', darkMode);
+  themeButton.setAttribute('aria-pressed', String(darkMode));
+  themeButton.setAttribute('aria-label', darkMode ? 'Switch to light mode' : 'Switch to dark mode');
+  themeButton.querySelector('.theme-label').textContent = darkMode ? 'Lights on' : 'Lights off';
 }
 applyTheme();
-themeButton.addEventListener("click", () => {
+themeButton.addEventListener('click', () => {
   darkMode = !darkMode;
   applyTheme();
-  try { localStorage.setItem("govind-portfolio-theme", darkMode ? "dark" : "light"); } catch (_) {}
+  try { localStorage.setItem('govind-portfolio-theme', darkMode ? 'dark' : 'light'); } catch (_) {}
 });
-year.textContent = new Date().getFullYear();
+document.querySelector('#year').textContent = new Date().getFullYear();
 
-/* A tiny, safe, fixed-command profile terminal — no arbitrary code evaluation. */
-const profileCommands = {
-  whoami: ["Govind Upadhyay","BCA student\nAspiring software developer\nLearning by building real projects."],
-  skills: ["My toolkit","Python · Java · C · C++\nJavaScript · HTML · CSS · SQL\nData Analytics · Data Structures"],
-  mission: ["Learn. Build. Improve.","Solve real problems.\nUnderstand how software works.\nGrow into a professional developer."]
+const profiles = {
+  intro: ['Learning.\nBuilding.\nDoing it again.', 'Aspiring software developer.\nAlways something new to figure out.'],
+  tools: ['A few tools.\nA lot of\npossibilities.', 'Python, Java, C, C++\nHTML, CSS, JavaScript, SQL'],
+  next: ['One idea.\nOne project.\nOne step on.', 'Build useful projects.\nGrow into a software developer.']
 };
-const terminalButtons = document.querySelectorAll(".terminal-command");
-terminalButtons.forEach(button => button.addEventListener("click", () => {
-  const cmd = button.dataset.command;
-  if (!Object.hasOwn(profileCommands, cmd)) return;
-  document.querySelector("#terminal-command").textContent = cmd;
-  const output = document.querySelector("#terminal-output");
-  const answer = document.createElement("p");
-  answer.className = "terminal-answer";
-  answer.textContent = profileCommands[cmd][0];
-  const details = document.createElement("p");
-  details.style.whiteSpace = "pre-line";
-  details.textContent = profileCommands[cmd][1];
-  output.replaceChildren(answer, details);
-  terminalButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+const profileButtons = document.querySelectorAll('[data-profile]');
+profileButtons.forEach(button => button.addEventListener('click', () => {
+  const profile = profiles[button.dataset.profile];
+  if (!profile) return;
+  document.querySelector('.profile-title').textContent = profile[0];
+  document.querySelector('.profile-description').textContent = profile[1];
+  profileButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
 }));
-/* Stack example. push and pop operate on the end of a JavaScript array. */
-const stack = ["10", "20", "30"];
-const stackForm = document.querySelector("#stack-form");
-const stackInput = document.querySelector("#stack-value");
-const stackList = document.querySelector("#stack-list");
-const feedback = document.querySelector("#stack-feedback");
-const popButton = document.querySelector("#pop-stack");
-const pushButton = stackForm.querySelector("button");
-function renderStack(message) {
-  stackList.replaceChildren(...[...stack].reverse().map(value => {
-    const item = document.createElement("li");
-    item.textContent = value;
-    return item;
-  }));
-  popButton.disabled = stack.length === 0;
-  pushButton.disabled = stack.length >= 6;
-  feedback.textContent = message + " " + (stack.length ? "Top: " + stack.at(-1) + ". Size: " + stack.length + "." : "The stack is empty.");
+
+// Values stay in insertion order; only the removal rule changes between stack and queue.
+const values = ['10', '20', '30'];
+let mode = 'stack';
+const form = document.querySelector('#stack-form');
+const input = document.querySelector('#stack-value');
+const list = document.querySelector('#stack-list');
+const feedback = document.querySelector('#stack-feedback');
+const push = document.querySelector('#push-stack');
+const pop = document.querySelector('#pop-stack');
+const modeButtons = document.querySelectorAll('[data-mode]');
+function render(message) {
+  const ordered = mode === 'stack' ? [...values].reverse() : [...values];
+  list.replaceChildren();
+  ordered.forEach((value, index) => {
+    const item = document.createElement('li');
+    const label = document.createElement('span');
+    label.textContent = value;
+    item.append(label);
+    if (index === 0) {
+      const hint = document.createElement('small');
+      hint.textContent = 'Next out';
+      item.append(hint);
+    }
+    list.append(item);
+  });
+  if (!ordered.length) {
+    const empty = document.createElement('li');
+    empty.className = 'empty';
+    empty.textContent = 'Empty. Add a value to get started.';
+    list.append(empty);
+  }
+  push.disabled = values.length >= 6;
+  pop.disabled = values.length === 0;
+  document.querySelector('#stack-count').textContent = values.length;
+  feedback.textContent = `${message} ${values.length ? `Next out: ${ordered[0]}. Size: ${values.length}.` : 'The ' + mode + ' is empty.'}`;
 }
-stackForm.addEventListener("submit", event => {
+modeButtons.forEach(button => button.addEventListener('click', () => {
+  mode = button.dataset.mode;
+  const isStack = mode === 'stack';
+  modeButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  document.querySelector('#lab-rule').textContent = isStack ? 'Last in. First out.' : 'First in. First out.';
+  document.querySelector('#lab-explanation').textContent = isStack ? 'A stack removes the most recently added value. Think of undoing your last edit.' : 'A queue removes the earliest added value. Think of people waiting in a line.';
+  document.querySelector('#diagram-label').textContent = isStack ? 'Next out / top' : 'Next out / front';
+  document.querySelector('#diagram-foot').textContent = isStack ? 'New values arrive at the top.' : 'New values join at the back (bottom).';
+  push.textContent = isStack ? 'Push' : 'Enqueue';
+  pop.textContent = isStack ? 'Pop' : 'Dequeue';
+  render(`Switched to ${mode}.`);
+}));
+form.addEventListener('submit', event => {
   event.preventDefault();
-  const value = stackInput.value.trim();
-  if (!value || stack.length >= 6) { feedback.textContent = "Enter a value or pop an item first (maximum 6)."; return; }
-  stack.push(value);
-  stackInput.value = "";
-  renderStack("Pushed " + value + ".");
+  const value = input.value.trim();
+  if (!value) { feedback.textContent = 'Enter a value first; spaces alone do not count.'; input.focus(); return; }
+  if (values.length >= 6) { feedback.textContent = 'The example holds six values. Remove one before adding another.'; return; }
+  values.push(value);
+  input.value = '';
+  render(`Added ${value}.`);
+  input.focus();
 });
-popButton.addEventListener("click", () => {
-  if (stack.length) renderStack("Popped " + stack.pop() + ".");
+pop.addEventListener('click', () => {
+  if (!values.length) return;
+  const removed = mode === 'stack' ? values.pop() : values.shift();
+  render(`Removed ${removed}.`);
 });
-document.querySelector("#clear-stack").addEventListener("click", () => {
-  stack.length = 0;
-  stack.push("10", "20", "30");
-  renderStack("Reset to the starting stack.");
+document.querySelector('#clear-stack').addEventListener('click', () => {
+  values.splice(0, values.length, '10', '20', '30');
+  render('Reset to 10, 20, 30.');
 });
+render('Stack ready.');
