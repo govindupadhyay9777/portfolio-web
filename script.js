@@ -97,3 +97,19 @@ document.querySelector('#clear-stack').addEventListener('click', () => {
   render('Reset to 10, 20, 30.');
 });
 render('Stack ready.');
+
+// Reveal larger sections as they enter the viewport; the page remains fully readable without JS.
+const fadeTargets = document.querySelectorAll('.skills, .signal-section, .playground, .next-section, .contact');
+fadeTargets.forEach(item => item.classList.add('fade-target'));
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+  fadeTargets.forEach(item => item.classList.add('is-visible'));
+} else {
+  const fadeObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      fadeObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
+  fadeTargets.forEach(item => fadeObserver.observe(item));
+}

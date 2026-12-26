@@ -60,3 +60,8 @@ body.dark{--paper:#0b1424;--surface:#132238;--ink:#f5f8ff;--muted:#aebbd0;--line
 @media(max-width:600px){.process-notes{grid-template-columns:minmax(0,1fr);margin-top:28px}.process-notes article{padding:20px}.signal-section{padding-block:68px}.signal-grid h2{font-size:48px}.process-visual,.signal-visual{border-radius:14px}.hero-copy>*,.profile-board,.ticker-inner,.process-intro,.process-notes article,.project,.signal-grid,.lab,.planned-list article{animation-duration:.5s}}
 @media(prefers-reduced-motion:reduce){.process-visual,.signal-visual,.monogram{animation:none}.hero-copy>*,.profile-board,.ticker-inner,.process-intro,.process-notes article,.project,.signal-grid,.lab,.planned-list article{animation:none}}
 body.dark .monogram{background:#2563eb;color:#fff;box-shadow:0 5px 14px rgb(0 0 0 / 28%)}
+
+/* Scroll fade: JS adds .fade-target so content stays readable when JavaScript is disabled. */
+.fade-target{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.fade-target.is-visible{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.fade-target{opacity:1;transform:none;transition:none}}
+/* Keep disclosure controls perfectly stable while their surrounding card is interactive. */
+.project,.planned-list article{animation:none}
