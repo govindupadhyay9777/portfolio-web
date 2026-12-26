@@ -2,7 +2,7 @@
 
 ## Direction
 
-A professional developer portfolio with a navy-and-white foundation, blue actions, restrained cards, clear spacing, and structured project-first content. The primary action is to inspect real work. Intended readers are collaborators and people considering an early-career developer for learning or internship opportunities.
+A professional developer portfolio with a signal-board direction: a navy grid hero, blue actions, orange emphasis, restrained cards, clear spacing, and structured project-first content. The primary action is to inspect real work. Intended readers are collaborators and people considering an early-career developer for learning or internship opportunities.
 
 The portfolio keeps its original HTML/CSS/JavaScript stack. It does not need a framework or backend. The redesign replaces the old layered CSS overrides with one token-driven stylesheet.
 
@@ -21,11 +21,12 @@ The portfolio keeps its original HTML/CSS/JavaScript stack. It does not need a f
 
 | Role | Value |
 | --- | --- |
-| Primary action | `#1d4ed8` |
+| Primary action | `#2457e6` |
 | Interactive highlight | `#dbeafe` |
-| Paper | `#f8fafc` |
-| Ink | `#0f172a` |
-| Secondary project artwork | `#f0fdf4` |
+| Paper | `#f5f7fb` |
+| Ink | `#132238` |
+| Secondary project artwork | `#e9faf3` |
+| Signal accent | `#ff7849` |
 | Main type | Inter / system sans-serif |
 | Section accent type | Georgia / Times New Roman / serif |
 | Technical values | Courier New / monospace |
@@ -38,6 +39,7 @@ These repositories were reviewed as source material. This is a hand-implemented 
 
 | Repository | Application or scope decision |
 | --- | --- |
+| [Astryx](https://github.com/meta/astryx) | Used its token-driven, reusable-component mindset for the portfolio's color roles, navigation states, cards, and responsive interaction surfaces. Astryx runtime code was not copied into this static site. |
 | [REA](https://github.com/morluto/rea) | Reviewed its evidence-first inspection approach. The existing portfolio source was already available, so no binary analysis or REA runtime was needed. |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | Applied the simple-implementation approach: browser-native details, no framework, no backend, and focused interaction checks. |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Referenced its typography, real-content, responsive layout, focus, and reduced-motion guidance. Chose a custom playful direction; this is not a full automated Hallmark run. |
