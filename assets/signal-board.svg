@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract software signal board</title>
+  <desc id="desc">A dark grid with connected blue and orange interface panels representing ideas becoming software.</desc>
+  <rect width="900" height="620" rx="28" fill="#0d1b2a"/>
+  <g opacity=".18" stroke="#9fb9dc" stroke-width="1"><path d="M60 0v620M180 0v620M300 0v620M420 0v620M540 0v620M660 0v620M780 0v620M0 80h900M0 200h900M0 320h900M0 440h900M0 560h900"/></g>
+  <path d="M110 468 300 290l140 112 205-232 145 128" fill="none" stroke="#ff7849" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="110" cy="468" r="12" fill="#ff7849"/><circle cx="300" cy="290" r="12" fill="#2457e6"/><circle cx="440" cy="402" r="12" fill="#fff"/><circle cx="645" cy="170" r="12" fill="#2457e6"/><circle cx="790" cy="298" r="12" fill="#ff7849"/>
+  <rect x="92" y="76" width="250" height="92" rx="14" fill="#132238" stroke="#496688"/><text x="118" y="112" fill="#aebbd0" font-family="Arial,sans-serif" font-size="14">BUILD / SIGNAL 01</text><text x="118" y="146" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">Idea → interface</text>
+  <rect x="548" y="382" width="246" height="118" rx="14" fill="#2457e6"/><text x="578" y="420" fill="#dbeafe" font-family="Arial,sans-serif" font-size="14">STATUS</text><text x="578" y="458" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">Keep shipping.</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Build, test, refine loop</title>
+  <desc id="desc">Three connected cards show the iterative process of understanding, building, and improving a project.</desc>
+  <rect width="720" height="420" rx="24" fill="#e8f0ff"/>
+  <path d="M170 210h380" stroke="#9db5dc" stroke-width="4" stroke-dasharray="10 12"/>
+  <g font-family="Arial,sans-serif"><rect x="42" y="126" width="180" height="168" rx="18" fill="#fff" stroke="#c8d8f4"/><text x="70" y="166" fill="#2457e6" font-size="14" font-weight="700">01</text><text x="70" y="208" fill="#132238" font-size="24" font-weight="700">Understand</text><text x="70" y="242" fill="#5d6b82" font-size="15">Ask better questions.</text>
+  <rect x="270" y="126" width="180" height="168" rx="18" fill="#132238"/><text x="298" y="166" fill="#ff956f" font-size="14" font-weight="700">02</text><text x="298" y="208" fill="#fff" font-size="24" font-weight="700">Build</text><text x="298" y="242" fill="#aebbd0" font-size="15">Make the idea tangible.</text>
+  <rect x="498" y="126" width="180" height="168" rx="18" fill="#ff7849"/><text x="526" y="166" fill="#132238" font-size="14" font-weight="700">03</text><text x="526" y="208" fill="#132238" font-size="24" font-weight="700">Refine</text><text x="526" y="242" fill="#24324a" font-size="15">Test. Learn. Improve.</text></g>
+</svg>
