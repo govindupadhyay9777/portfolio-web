@@ -1,26 +1,4 @@
 const themeButton = document.querySelector('#theme');
-const nav = document.querySelector('.nav');
-const menuButton = document.querySelector('#menu');
-document.body.classList.add('js-ready');
-let menuTimer;
-const closeMenu = () => {
-  clearTimeout(menuTimer);
-  nav.classList.remove('menu-open');
-  menuButton.setAttribute('aria-expanded', 'false');
-  menuButton.setAttribute('aria-label', 'Open navigation menu');
-};
-const scheduleMenuClose = () => {
-  clearTimeout(menuTimer);
-  menuTimer = setTimeout(closeMenu, 15000);
-};
-menuButton.addEventListener('click', () => {
-  const isOpen = nav.classList.toggle('menu-open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-  menuButton.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
-  if (isOpen) scheduleMenuClose(); else clearTimeout(menuTimer);
-});
-menuButton.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
-document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', closeMenu));
 let darkMode = false;
 try { darkMode = localStorage.getItem('govind-portfolio-theme') === 'dark'; } catch (_) {}
 function applyTheme() {
