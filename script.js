@@ -113,3 +113,16 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('Intersec
   }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
   fadeTargets.forEach(item => fadeObserver.observe(item));
 }
+
+// Keep the sticky navbar oriented as the visitor moves through the page.
+const navItems = [...document.querySelectorAll('.nav-links a')];
+const navSections = navItems.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const setActiveNav = id => navItems.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${id}`));
+navItems.forEach(link => link.addEventListener('click', () => setActiveNav(link.getAttribute('href').slice(1))));
+if ('IntersectionObserver' in window) {
+  const navObserver = new IntersectionObserver(entries => {
+    const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (visible) setActiveNav(visible.target.id);
+  }, { rootMargin: '-35% 0px -55% 0px', threshold: [0, .2, .5] });
+  navSections.forEach(section => navObserver.observe(section));
+}
