@@ -86,6 +86,22 @@ body.dark .site-header{background:transparent;border:0}.site-header .nav{backgro
 @media(max-width:800px){.site-header{padding-top:8px}.nav{border-radius:14px}.nav-links{gap:2px}.nav-links a{padding-inline:9px;font-size:12px}.nav-links a:last-child{padding-inline:11px}}
 @media(max-width:600px){.site-header{padding-top:6px}.nav{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;padding:9px 10px}.nav-links{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px;padding:4px;margin-top:2px;border-radius:10px}.nav-links a{flex:1 1 auto;justify-content:center;min-height:36px;padding:6px 7px;font-size:11px}.nav-links a:last-child{flex:0 1 auto}.theme-toggle{grid-column:2;grid-row:1}.brand{font-size:12px}}
 
+/* Final precedence: normal, full-width, non-floating navbar. */
+.site-header{position:sticky!important;top:0!important;z-index:20!important;width:100%!important;padding:0!important;background:#fff!important;border:0!important;border-bottom:1px solid #e2e8f0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.site-header .nav{display:flex!important;width:min(1240px,calc(100% - 80px))!important;min-height:76px!important;margin-inline:auto!important;padding:8px 0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.site-header .nav-links{display:flex!important;align-items:center!important;gap:24px!important;margin-left:auto!important;margin-right:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.site-header .nav-links a{background:transparent!important;border-radius:0!important;box-shadow:none!important;padding:8px 0!important;color:#475569!important}
+.site-header .nav-links a:hover,.site-header .nav-links a.active{background:transparent!important;color:#d97706!important}
+.site-header .nav-links a:last-child{background:#ee860b!important;border-radius:999px!important;color:#fff!important;padding:10px 18px!important}
+.site-header .theme-toggle{background:#f8fafc!important;border-color:#cbd5e1!important}
+body.dark .site-header{background:#242424!important;border-bottom-color:#3f4248!important}
+body.dark .site-header .nav{background:transparent!important}
+body.dark .site-header .nav-links{background:transparent!important}
+body.dark .site-header .nav-links a{color:#d1d5db!important}
+body.dark .site-header .nav-links a:hover,body.dark .site-header .nav-links a.active{background:transparent!important;color:#ffb45e!important}
+body.dark .site-header .nav-links a:last-child{background:#ee860b!important;color:#fff!important}
+@media(max-width:600px){.site-header .nav{display:grid!important;width:calc(100% - 36px)!important;grid-template-columns:minmax(0,1fr) 44px!important;gap:8px!important;padding:8px 0!important}.site-header .nav-links{grid-column:1/-1!important;grid-row:2!important;display:flex!important;flex-wrap:wrap!important;justify-content:space-between!important;gap:12px!important}.site-header .nav-links a{min-height:36px!important;padding:6px 7px!important;font-size:11px!important}.site-header .theme-toggle{grid-column:2!important;grid-row:1!important}}
+
 /* Remove the blue-heavy navbar treatment: neutral charcoal chrome with orange route/action accents. */
 .site-header .nav{background:#f8fafc;border-color:#cbd5e1}.monogram{background:#1f2937;color:#fff}.nav-links a:hover,.nav-links a.active{color:#d97706}.nav-links a:last-child,.nav-links a:last-child:hover,.nav-links a:last-child.active{background:#ee860b;color:#fff}.theme-toggle{color:#334155;border-color:#cbd5e1}.theme-toggle:hover{color:#d97706;border-color:#f2a24b}
 body.dark .site-header .nav{background:#252525;border-color:#4b5563;box-shadow:0 14px 34px rgb(0 0 0 / 30%)}body.dark .monogram{background:#111827;color:#fff}body.dark .nav-links{background:#303030;border-color:#4b5563}body.dark .nav-links a:hover,body.dark .nav-links a.active{background:#3a3a3a;color:#ffb45e}body.dark .nav-links a:last-child,body.dark .nav-links a:last-child:hover,body.dark .nav-links a:last-child.active{background:#ee860b;color:#fff}body.dark .theme-toggle{background:#f8fafc;color:#1f2937;border-color:#cbd5e1}
