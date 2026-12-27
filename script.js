@@ -1,4 +1,19 @@
 const themeButton = document.querySelector('#theme');
+const nav = document.querySelector('.nav');
+const menuButton = document.querySelector('#menu');
+document.body.classList.add('js-ready');
+const closeMenu = () => {
+  nav.classList.remove('menu-open');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', 'Open navigation menu');
+};
+menuButton.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('menu-open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+});
+menuButton.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', closeMenu));
 let darkMode = false;
 try { darkMode = localStorage.getItem('govind-portfolio-theme') === 'dark'; } catch (_) {}
 function applyTheme() {
