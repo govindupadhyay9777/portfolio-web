@@ -89,6 +89,8 @@ body.dark .site-header{background:transparent;border:0}.site-header .nav{backgro
 /* Remove the blue-heavy navbar treatment: neutral charcoal chrome with orange route/action accents. */
 .site-header .nav{background:#f8fafc;border-color:#cbd5e1}.monogram{background:#1f2937;color:#fff}.nav-links a:hover,.nav-links a.active{color:#d97706}.nav-links a:last-child,.nav-links a:last-child:hover,.nav-links a:last-child.active{background:#ee860b;color:#fff}.theme-toggle{color:#334155;border-color:#cbd5e1}.theme-toggle:hover{color:#d97706;border-color:#f2a24b}
 body.dark .site-header .nav{background:#252525;border-color:#4b5563;box-shadow:0 14px 34px rgb(0 0 0 / 30%)}body.dark .monogram{background:#111827;color:#fff}body.dark .nav-links{background:#303030;border-color:#4b5563}body.dark .nav-links a:hover,body.dark .nav-links a.active{background:#3a3a3a;color:#ffb45e}body.dark .nav-links a:last-child,body.dark .nav-links a:last-child:hover,body.dark .nav-links a:last-child.active{background:#ee860b;color:#fff}body.dark .theme-toggle{background:#f8fafc;color:#1f2937;border-color:#cbd5e1}
+/* Remove the large outer theme panel around the navbar. */
+.site-header .nav,body.dark .site-header .nav{background:transparent;border-color:transparent;box-shadow:none}
 
 /* Satya Tour & Travels-inspired navigation: blue utility strip, white sticky bar,
    direct links, and one orange action. */
