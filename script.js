@@ -1,18 +1,3 @@
-const themeButton = document.querySelector('#theme');
-let darkMode = false;
-try { darkMode = localStorage.getItem('govind-portfolio-theme') === 'dark'; } catch (_) {}
-function applyTheme() {
-  document.body.classList.toggle('dark', darkMode);
-  themeButton.setAttribute('aria-pressed', String(darkMode));
-  themeButton.setAttribute('aria-label', darkMode ? 'Switch to light mode' : 'Switch to dark mode');
-  themeButton.querySelector('.theme-label').textContent = darkMode ? 'Lights on' : 'Lights off';
-}
-applyTheme();
-themeButton.addEventListener('click', () => {
-  darkMode = !darkMode;
-  applyTheme();
-  try { localStorage.setItem('govind-portfolio-theme', darkMode ? 'dark' : 'light'); } catch (_) {}
-});
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const profiles = {
