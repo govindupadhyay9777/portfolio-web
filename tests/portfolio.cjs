@@ -45,12 +45,12 @@ const { chromium } = require('playwright');
     await page.locator('[data-profile="next"]').click();
     assert.match(await page.locator('.profile-description').textContent(), /Grow into/);
     await page.locator('[data-profile="intro"]').click();
-    await page.locator('#theme').click();
-    assert(await page.locator('body').evaluate(el => el.classList.contains('dark')));
-    await page.reload();
-    assert(await page.locator('body').evaluate(el => el.classList.contains('dark')), 'Theme should persist');
-    if (screenshots) await page.screenshot({path:path.join(screenshots,'portfolio-dark.png'),fullPage:true});
-    await page.locator('#theme').click();
+    assert.equal(await page.locator('#theme').count(), 0, 'Portfolio stays light-only');
+    await page.locator('[data-profile="tools"]').click();
+    assert.match(await page.locator('#profile-code').textContent(), /const toolbox/);
+    assert.match(await page.locator('#profile-code .code-string').first().textContent(), /Python/);
+    await page.locator('[data-profile="intro"]').click();
+    assert.match(await page.locator('#profile-code').textContent(), /Govind Upadhyay/);
     await page.locator('summary').first().click();
     assert(await page.locator('details').first().getAttribute('open') !== null);
     await page.locator('summary').first().click();
@@ -105,6 +105,7 @@ const { chromium } = require('playwright');
     await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked storage'); } }));
     const privatePage = await blocked.newPage();
     await privatePage.goto(url);
-    console.log('PASS: 9 viewport widths; anchors; profile selection; saved theme; details; stack/queue ordering; capacity; empty state; validation; literal input; keyboard focus; reduced motion; no-JS content; blocked storage.');
+    console.log('PASS: 9 viewport widths; anchors; profile selection; code tabs; light-only theme; details; stack/queue ordering; capacity; empty state; validation; literal input; keyboard focus; reduced motion; no-JS content; blocked storage.');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
+

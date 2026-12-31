@@ -5,9 +5,60 @@ const profiles = {
   tools: ['A few tools.\nA lot of\npossibilities.', 'Python, Java, C, C++\nHTML, CSS, JavaScript, SQL'],
   next: ['One idea.\nOne project.\nOne step on.', 'Build useful projects.\nGrow into a software developer.']
 };
+const codeSnippets = {
+  intro: `const developer = {
+  name: "Govind Upadhyay",
+  education: "BCA",
+  focus: [
+    "Web development",
+    "Python & data",
+    "Creative projects"
+  ],
+  mindset: "Keep building"
+};
+
+developer.buildSomething();`,
+  tools: `const toolbox = {
+  languages: [
+    "Python", "Java", "C", "C++"
+  ],
+  web: ["HTML", "CSS", "JavaScript"],
+  data: ["SQL", "Data Analytics"],
+  foundations: [
+    "Data Structures",
+    "Operating Systems",
+    "Software Engineering"
+  ]
+};`,
+  next: `const nextSteps = [
+  "Strengthen JavaScript",
+  "Explore TypeScript",
+  "Build useful projects",
+  "Keep learning in public"
+];
+
+for (const idea of nextSteps) {
+  learn(idea);
+  practice(idea);
+  build(idea);
+}`
+};
+function showCode(source) {
+  const code = document.createElement('code');
+  source.split(/("[^"\n]*"|\b(?:const|for|of)\b)/g).forEach(part => {
+    if (part.startsWith('"') || /^(const|for|of)$/.test(part)) {
+      const span = document.createElement('span');
+      span.className = part.startsWith('"') ? 'code-string' : 'code-key';
+      span.textContent = part;
+      code.append(span);
+    } else code.append(document.createTextNode(part));
+  });
+  document.querySelector('#profile-code').replaceChildren(code);
+}
 const profileButtons = document.querySelectorAll('[data-profile]');
 profileButtons.forEach(button => button.addEventListener('click', () => {
   const profile = profiles[button.dataset.profile];
+  showCode(codeSnippets[button.dataset.profile]);
   if (!profile) return;
   document.querySelector('.profile-title').textContent = profile[0];
   document.querySelector('.profile-description').textContent = profile[1];
@@ -111,3 +162,4 @@ if ('IntersectionObserver' in window) {
   }, { rootMargin: '-35% 0px -55% 0px', threshold: [0, .2, .5] });
   navSections.forEach(section => navObserver.observe(section));
 }
+
