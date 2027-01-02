@@ -1,46 +1,51 @@
-# Govind Upadhyay — Portfolio
+# Govind Upadhyay — Developer Portfolio
 
-A Modern Developer Studio themed, light-only, portrait-free responsive portfolio for Govind Upadhyay, a BCA student and aspiring software developer. It presents current projects, GitHub repositories, learning goals, and an interactive Data Structures playground in a clear, human-centered interface.
+A lightweight, portrait-free portfolio using HTML, CSS and JavaScript, with charcoal typography, a light background and orange accents.
 
-[Visit the live portfolio](https://portfolio-web-ten-gilt.vercel.app/)
+**Live website:** https://portfolio-web-ten-gilt.vercel.app/
 
-## GitHub projects featured
+## Page sections
+Hero → About → Skills → Featured Projects → Other GitHub Projects → Interactive Playground → Contact → Footer.
 
-- [Forest Rider](https://github.com/govindupadhyay9777/Forest-Rider) — a forest-themed bike racing game.
-- [Digital Marketing Company](https://github.com/govindupadhyay9777/Digital-Marketing-Company) — a responsive lead-generation and SEO service website.
-- [SpamGuard AI](https://github.com/govindupadhyay9777/spamguard-ai) — an educational Python spam-detection project.
-- [Portfolio Web](https://github.com/govindupadhyay9777/portfolio-web) — this personal portfolio and interactive playground.
-- [CampusFlow](https://github.com/govindupadhyay9777/campusflow-college-management) — a college management system concept.
-- [InsightDash](https://github.com/govindupadhyay9777/Insightdash-Data-Analytics) — a CSV analytics dashboard with Python and Streamlit.
+## Featured projects
+| Project | Status | GitHub |
+| --- | --- | --- |
+| Forest Rider | Playable browser game | [Source](https://github.com/govindupadhyay9777/Forest-Rider) |
+| CampusFlow | Frontend prototype; localStorage demo authentication | [Source](https://github.com/govindupadhyay9777/campusflow-college-management) |
+| Digital Marketing Company | Static business site | [Source](https://github.com/govindupadhyay9777/Digital-Marketing-Company) |
+| SpamGuard AI | Educational classifier trained on 72 synthetic messages | [Source](https://github.com/govindupadhyay9777/spamguard-ai) |
+| InsightDash | Local-first Streamlit dashboard; no verified public demo | [Source](https://github.com/govindupadhyay9777/Insightdash-Data-Analytics) |
 
-## What the site includes
+Project covers are *concept artwork*, not screenshots. Source links and limitations are explicitly described.
 
-- Humanized project descriptions and a clear portfolio narrative.
-- Responsive layouts for mobile, tablet, and desktop.
-- Accessible keyboard focus states and readable content without JavaScript.
-- Interactive syntax-highlighted code tabs and stack/queue playground.
-- Off-white and charcoal styling, orange actions, and a full-width header.
-- Expanded footer with navigation, skills, and contact links.
-- Light-only design with no theme toggle or dark-mode persistence.
-- SEO metadata, canonical URL, Open Graph tags, and ProfilePage structured data.
+## Highlights
+- Full-width sticky navbar with mobile expandable menu (Escape key closes it).
+- Semantic headings, keyboard focus states, skip link and reduced-motion support.
+- Five clear project case studies.
+- Interactive developer profile tabs and Stack/Queue learning playground.
+- Responsive layouts, lazy-free lightweight typographic artwork, no CSS framework or runtime dependencies.
+- SEO metadata, sitemap and robots directives.
 
 ## Run locally
+```bash
+python3 -m http.server 8000
+```
+Open http://localhost:8000.
 
-Run `python3 -m http.server 8000`, then open `http://localhost:8000`.
+## Testing
+```bash
+node --check script.js
+# with Playwright + Chromium installed:
+node tests/portfolio.cjs
+```
+The test suite checks nine viewport widths, the mobile menu, keyboard focus, tab interactions, and Stack/Queue behavior. A passing test result requires executing the suite; having the script in the repository is not proof that it passed.
 
 ## Files
+- `index.html`: semantic page and content
+- `style.css`: styling and responsive design
+- `script.js`: accessible menu, code tab controls and playground
+- `tests/portfolio.cjs`: browser integration checks
+- `favicon.svg`, `robots.txt`, `sitemap.xml`: public metadata
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | Semantic content, project details, and repository shelf |
-| `style.css` | Design tokens, responsive layouts, animations, and footer styling |
-| `script.js` | Code tabs, stack/queue playground, and navigation behavior |
-| `favicon.svg` | GU monogram favicon |
-| `tests/portfolio.cjs` | Responsive and interaction checks |
-
-## Validate
-
-Run `node --check script.js`. With Playwright and its Chromium browser installed, start the local server and run `node tests/portfolio.cjs`.
-
-The site is deployed through Vercel from the `main` branch and uses no runtime dependencies or API keys.
-
+## Notes
+Contact email, LinkedIn and resume buttons are intentionally excluded until genuine details/files are supplied. Lighthouse/Core Web Vitals targets are goals, not measured results. This remains a static Vercel site, with no backend.
