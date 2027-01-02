@@ -163,3 +163,26 @@ if ('IntersectionObserver' in window) {
   navSections.forEach(section => navObserver.observe(section));
 }
 
+
+/* Accessible mobile navigation and reduced-motion-friendly case reveals */
+const menuToggle=document.querySelector('.menu-toggle');
+const mainNavigation=document.querySelector('#primary-navigation');
+if(menuToggle&&mainNavigation){
+ document.body.classList.add('js-nav');
+ const closeMenu=()=>{mainNavigation.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Open navigation')};
+ menuToggle.addEventListener('click',()=>{
+  const opened=menuToggle.getAttribute('aria-expanded')!=='true';
+  mainNavigation.classList.toggle('is-open',opened);
+  menuToggle.setAttribute('aria-expanded',String(opened));
+  menuToggle.setAttribute('aria-label',opened?'Close navigation':'Open navigation');
+ });
+ mainNavigation.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){closeMenu();menuToggle.focus()}});
+ document.addEventListener('click',e=>{if(!mainNavigation.contains(e.target)&&!menuToggle.contains(e.target))closeMenu()});
+ window.matchMedia('(min-width:601px)').addEventListener('change',e=>{if(e.matches)closeMenu()});
+}
+const cases=document.querySelectorAll('.case-card');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:0.07});
+ cases.forEach(card=>observer.observe(card));
+}
