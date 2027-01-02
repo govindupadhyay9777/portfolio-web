@@ -30,13 +30,23 @@ const { chromium } = require('playwright');
     for (const width of [320, 375, 390, 600, 768, 1024, 1280, 1440, 1920]) {
       await page.setViewportSize({ width, height: 900 });
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `Page overflows at ${width}px`);
-      const overflows = await page.locator('h1,h2,h3,p,.nav,.profile-board,.project-art,.lab,button,input').evaluateAll(els => els.filter(el => {
+      const overflows = await page.locator('h1,h2,h3,p,.nav,.profile-board,.case-art,.case-copy,.lab,button,input').evaluateAll(els => els.filter(el => {
         const r = el.getBoundingClientRect();
         return r.width > 0 && (r.left < -1 || r.right > innerWidth + 1 || (!el.classList.contains('profile-board') && el.scrollWidth > el.clientWidth + 2));
       }).map(el => ({ tag: el.tagName, class: el.className, text: el.textContent.slice(0, 30) })));
       assert.deepEqual(overflows, [], `Content overflows at ${width}px`);
       if (screenshots && [390, 1440].includes(width)) await page.screenshot({ path: path.join(screenshots, `portfolio-${width}.png`), fullPage: true });
     }
+    await page.setViewportSize({ width: 390, height: 844 });
+    const toggle=page.locator('.menu-toggle');
+    assert(await toggle.isVisible());
+    await toggle.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    await page.keyboard.press('Escape');
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+    await toggle.click();
+    await page.locator('#primary-navigation a[href="#projects"]').click();
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
     await page.setViewportSize({ width: 1280, height: 800 });
     assert(await page.locator('.hero-actions .button').evaluate(el => el.getBoundingClientRect().bottom < 800), 'Hero action should be above the desktop fold');
     await page.locator('[data-profile="tools"]').click();
@@ -51,9 +61,8 @@ const { chromium } = require('playwright');
     assert.match(await page.locator('#profile-code .code-string').first().textContent(), /Python/);
     await page.locator('[data-profile="intro"]').click();
     assert.match(await page.locator('#profile-code').textContent(), /Govind Upadhyay/);
-    await page.locator('summary').first().click();
-    assert(await page.locator('details').first().getAttribute('open') !== null);
-    await page.locator('summary').first().click();
+    assert.equal(await page.locator('.case-card').count(),5);
+    assert.equal(await page.locator('.case-card a[href*="github.com"]').count(),5);
     const first = () => page.locator('#stack-list li span').first().textContent();
     assert.equal(await first(), '30');
     await page.locator('#stack-value').fill('42');
@@ -98,9 +107,8 @@ const { chromium } = require('playwright');
     const plain = await noJS.newPage();
     await plain.goto(url);
     assert(await plain.locator('h1').isVisible());
-    assert.equal(await plain.locator('.project').count(), 3);
-    await plain.locator('summary').first().click();
-    assert(await plain.locator('details').first().getAttribute('open') !== null);
+    assert.equal(await plain.locator('.case-card').count(), 5);
+    assert(await plain.locator('.case-card').first().isVisible());
     const blocked = await browser.newContext();
     await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked storage'); } }));
     const privatePage = await blocked.newPage();
