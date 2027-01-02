@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-web-ten-gilt.vercel.app/sitemap.xml
