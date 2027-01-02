@@ -48,7 +48,7 @@ const { chromium } = require('playwright');
     await page.locator('#primary-navigation a[href="#projects"]').click();
     assert.equal(await toggle.getAttribute('aria-expanded'),'false');
     await page.setViewportSize({ width: 1280, height: 800 });
-    assert(await page.locator('.hero-actions .button').evaluate(el => el.getBoundingClientRect().bottom < 800), 'Hero action should be above the desktop fold');
+    assert(await page.locator('.hero-actions .button').first().evaluate(el => el.getBoundingClientRect().bottom < 800), 'Hero action should be above the desktop fold');
     await page.locator('[data-profile="tools"]').click();
     assert.equal(await page.locator('[data-profile="tools"]').getAttribute('aria-pressed'), 'true');
     assert.match(await page.locator('.profile-description').textContent(), /Python, Java/);
